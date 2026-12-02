@@ -18,3 +18,9 @@
 - New sequences: Gavin's "Q4 Claims & Insurance | Leader" went active Dec 1 and was added as a row (16 leads, 16 contacted, 15 in sequence, 1 spam-blocked; 26 steps). Gavin's "Claims Platform | Anna" started Dec 1, so its "not yet started" row now shows counts (54/54/54/0/0). Both have meetings null until the Salesforce run fills it. Drafts went from 4 to 3.
 - Unusual: the sequence note, written by page code outside OUTBOUND, still says "two running sequences" and that the Anna sequence has none contacted. It now covers five running sequences. The outbound notes block (Nov 30) is also out of date. Neither was edited.
 - Unchanged: lead counts for the Brad, Aleks, and Q4 Influencer rows (Mondays only), last week's task counts, all replies (0), the three remaining not-started rows, and every meetings field.
+
+## 2026-12-02 (Wed, 06:51 CT run)
+- Emails: Gavin sent 142 this week (Nov 30–Dec 2) and 33 last week (Nov 23–29). Kemi sent 0 both weeks. Neither made any calls.
+- Tasks: none overdue. Gavin has 125 upcoming this week (1 call task due today, 124 automatic LinkedIn connects due Dec 3–4); Kemi has 0.
+- No new sequence. Kemi's two sequences and Gavin's Claims Platform Brad sequence are still drafts. Replies are still 0 on all five running sequences. Kemi had no analytics rows, and she has only drafts, so her zeros stand.
+- Page left as is: every figure matched what was already published (asOf Dec 2, Updated sentence Dec 2), so nothing was edited. Lead counts not refreshed because today isn't Monday; meetings fields untouched. Page script passes node --check.
