@@ -24,3 +24,10 @@
 - Tasks: none overdue. Gavin has 125 upcoming this week (1 call task due today, 124 automatic LinkedIn connects due Dec 3–4); Kemi has 0.
 - No new sequence. Kemi's two sequences and Gavin's Claims Platform Brad sequence are still drafts. Replies are still 0 on all five running sequences. Kemi had no analytics rows, and she has only drafts, so her zeros stand.
 - Page left as is: every figure matched what was already published (asOf Dec 2, Updated sentence Dec 2), so nothing was edited. Lead counts not refreshed because today isn't Monday; meetings fields untouched. Page script passes node --check.
+
+## 2026-12-03 (Thu)
+- Emails/calls: Gavin sent 142 emails this week (Nov 30–Dec 3) and 33 last week (Nov 23–29); Kemi 0 both weeks. No calls dialed by either (analytics returned no call records account-wide).
+- Tasks: Gavin 1 overdue (a Dec 2 call task) and 106 upcoming through Sunday (mostly automatic LinkedIn connects due today); Kemi 1 overdue (a Dec 2 call task) and 0 upcoming.
+- Sequence change: Kemi's "Claims Platform | Anna | Calls + LinkedIn" went active (started Dec 2). Its row now shows 23 steps (18 calls, 5 LinkedIn), 60 leads, 9 contacted, 60 active, 0 finished, 0 problems. Meetings set to null for the Salesforce run. Kemi's note changed to "One sequence not yet started".
+- Unusual: Kemi has her first overdue call task, and Gavin still has no calls logged despite 12+ call steps across his active sequences. No email replies on any tracked sequence.
+- Unchanged: lead counts on existing rows (not Monday), tasksLast/callTasksLast, drafts (3), all meetings fields, Gavin's Brad (Claims Platform) and Kemi's Brad rows (still drafts/not started). Published and read back: asOf Dec 3 confirmed; node --check passed.
