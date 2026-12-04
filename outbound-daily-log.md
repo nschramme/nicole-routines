@@ -31,3 +31,10 @@
 - Sequence change: Kemi's "Claims Platform | Anna | Calls + LinkedIn" went active (started Dec 2). Its row now shows 23 steps (18 calls, 5 LinkedIn), 60 leads, 9 contacted, 60 active, 0 finished, 0 problems. Meetings set to null for the Salesforce run. Kemi's note changed to "One sequence not yet started".
 - Unusual: Kemi has her first overdue call task, and Gavin still has no calls logged despite 12+ call steps across his active sequences. No email replies on any tracked sequence.
 - Unchanged: lead counts on existing rows (not Monday), tasksLast/callTasksLast, drafts (3), all meetings fields, Gavin's Brad (Claims Platform) and Kemi's Brad rows (still drafts/not started). Published and read back: asOf Dec 3 confirmed; node --check passed.
+
+## 2026-12-04 (Fri)
+- Emails/calls: Gavin sent 161 emails this week (Nov 30–Dec 4) and 33 last week (Nov 23–29), 0 calls both weeks. Kemi sent 0 emails both weeks and dialed 1 call this week (0 last week).
+- Tasks: Gavin 84 overdue (82 automatic LinkedIn connects due Dec 3 that have not run, plus call tasks due Dec 2 and Dec 3) and 25 upcoming through Sunday; Kemi 0 overdue, 1 upcoming (a call due today).
+- Sequence change: Gavin's and Kemi's Claims Platform Brad sequences went active (both started Dec 3) and were filled in as new rows, replacing "Not yet started": Gavin Brad has 27 steps (11 emails, 11 calls, 5 LinkedIn), 19 leads, 19 contacted, 19 active; Kemi Brad has 24 steps (19 calls, 5 LinkedIn), 21 leads, 20 contacted, 21 active. Meetings set to null for the Salesforce run. Kemi's note cleared.
+- Unusual: the 82 stuck LinkedIn connects suggest Gavin's LinkedIn automation may have stalled. Replies now count threads: 1 on Gavin's Q4 Influencer sequence and 2 on Aleks's (both out-of-office auto-replies). The sequence note (page code outside OUTBOUND) still says "two running sequences" and "four sequences that have not started"; not edited.
+- Unchanged: lead counts on existing rows (not Monday), tasksLast/callTasksLast, drafts (3), all meetings fields. Published and read back: asOf Dec 4 confirmed; node --check passed.
