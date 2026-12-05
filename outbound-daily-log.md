@@ -38,3 +38,10 @@
 - Sequence change: Gavin's and Kemi's Claims Platform Brad sequences went active (both started Dec 3) and were filled in as new rows, replacing "Not yet started": Gavin Brad has 27 steps (11 emails, 11 calls, 5 LinkedIn), 19 leads, 19 contacted, 19 active; Kemi Brad has 24 steps (19 calls, 5 LinkedIn), 21 leads, 20 contacted, 21 active. Meetings set to null for the Salesforce run. Kemi's note cleared.
 - Unusual: the 82 stuck LinkedIn connects suggest Gavin's LinkedIn automation may have stalled. Replies now count threads: 1 on Gavin's Q4 Influencer sequence and 2 on Aleks's (both out-of-office auto-replies). The sequence note (page code outside OUTBOUND) still says "two running sequences" and "four sequences that have not started"; not edited.
 - Unchanged: lead counts on existing rows (not Monday), tasksLast/callTasksLast, drafts (3), all meetings fields. Published and read back: asOf Dec 4 confirmed; node --check passed.
+
+## 2026-12-05 (Sat)
+- Emails and calls unchanged from yesterday: Gavin sent 161 emails this week (Nov 30–Dec 5) and 33 last week (Nov 23–29), with no calls either week. Kemi sent no emails and made 1 call this week (Dec 3), with nothing last week.
+- Tasks: Gavin has 100 overdue (98 automatic LinkedIn connection requests due Dec 3–4 and 2 calls), down from 104. He has 22 upcoming through Sunday (21 due today, mostly calls, plus 1 on Dec 6), down from 25. Kemi has 1 overdue call and 0 upcoming this week (was 1). The overdue LinkedIn figure in the task breakdown went from 102 to 98 so it still adds up to the totals.
+- No new sequences: Gavin has 5 active, Kemi 2 active, 3 drafts. Replies unchanged (Aleks 2, Gavin Influencer 1, others 0).
+- Unusual: analytics shows 224 tasks completed this week for Gavin and 53 for Kemi, but the page's per-type "done" figures (220 and 42) were left as published because this run doesn't own them. Gavin's automatic LinkedIn connects have now been stuck since Dec 3.
+- Left unchanged: sequence lead counts (they only update on Mondays), tasksLast, callTasksLast, every meetings field, drafts, and the rest of the page. node --check passed and the read-back shows asOf Dec 5.
