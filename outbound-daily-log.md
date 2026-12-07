@@ -52,3 +52,9 @@
 - No new sequences: Gavin has 5 active, Kemi 2 active, 3 drafts. Replies unchanged (Aleks 2, Gavin Influencer 1, others 0).
 - Unusual: Gavin's overdue manual calls went from 2 to 22. Analytics still shows 224 tasks completed for Gavin and 53 for Kemi, against the per-type "done" figures of 220 and 42, which were left as published.
 - Left unchanged: sequence lead counts (they only update on Mondays), tasksLast, callTasksLast, drafts, every meetings field, and the rest of the page. node --check passed and the read-back shows asOf Dec 6.
+
+## 2026-12-07 (Mon)
+- Emails and calls: no emails or calls yet this week (Dec 7) for either BDR. Last week (Nov 30–Dec 6) Gavin sent 161 emails and Kemi made 1 call. Analytics completed tasks last week: Gavin 224, Kemi 53. Completed call tasks last week: Gavin 0, Kemi 1.
+- Tasks: Gavin has 116 overdue (76 automatic LinkedIn connection requests still stuck since Dec 3–4, plus 40 calls) and 21 upcoming this week (19 due today, 2 later). Kemi has 11 overdue calls and 41 upcoming (38 due today). No new sequences: 5 active for Gavin, 2 for Kemi, Aleks's kept, 3 drafts. Monday lead counts: Aleks's sequence now 1 active and 35 finished (was 20/16); Gavin Influencer 72 contacted, 70 active, 1 finished (was 71/71/0); Kemi Anna 30 contacted (was 9). Replies unchanged (Aleks 2, Gavin Influencer 1).
+- Unusual: analytics returned no value for Gavin's calls or Kemi's emails last week; both stay 0, the figure already published for that week. Overdue is counted by Central-time due date, so Kemi's calls due just after midnight today count as upcoming.
+- Left unchanged: the per-type task breakdown (tasksByType, not in this run's list, still shows last week's done and Dec 6 overdue figures), every meetings field, drafts, and the rest of the page. node --check passed and the read-back shows asOf Dec 7.
