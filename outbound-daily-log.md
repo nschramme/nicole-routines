@@ -65,3 +65,10 @@
 - New sequence: none. There are 7 active sequences plus Aleks's. There are still 3 drafts.
 - Unusual: Kemi's overdue count jumped from 11 to 68. Ten of her LinkedIn connect tasks were due at 05:02 UTC on Dec 8, which is Dec 7 in Central time, so they count as overdue. Analytics returned no rows for this week's emails or calls for either BDR, or for Kemi's emails last week. Both have sequences, so those figures were left as published (all 0). Automatic LinkedIn connects have been sitting overdue since Dec 3, which may mean the LinkedIn automation is stalled.
 - Left unchanged: on a Tuesday, the run does not change sequence lead counts, tasksLast, callTasksLast or tasksByType. Replies were checked and still match (0/2/1/0/0/0/0/0). The meetings fields were not touched. The page script passed node --check, and the read-back shows asOf Dec 8.
+
+## 2026-12-09 (Wed)
+- Emails and calls: this week (Dec 7–9) Gavin sent 0 emails and made 4 calls (45 tasks completed). Kemi had 0 and 0. Last week (Nov 30–Dec 6) Gavin sent 161 emails and made 0 calls, and Kemi sent 0 emails and made 1 call. Only Gavin's calls this week changed (0 → 4).
+- Tasks: Gavin has 61 overdue, all calls (was 97), and 57 upcoming (was 21): 25 calls, 31 LinkedIn connects, 1 LinkedIn message. Most of those are due today. Kemi has 79 overdue (was 68): 49 calls and 30 automatic LinkedIn connects. She has 2 upcoming (was 3).
+- New sequence: none. There are 7 active sequences plus Aleks's, and 3 drafts. Replies were checked and still match (0/2/1/0/0/0/0/0).
+- Unusual: Kemi's overdue tasks keep growing and nothing of hers shows as done this week (0 calls, 0 tasks). The 30 automatic LinkedIn connects sitting overdue suggest her LinkedIn automation may be stalled. Analytics returned no rows for Kemi this week. She has sequences, so her figures stay as published (0).
+- Left unchanged: it's Wednesday, so this run doesn't touch sequence lead counts, tasksLast, callTasksLast or the outbound note. tasksByType isn't in this run's list, so it's still stale. The meetings fields weren't touched. node --check passed, and the read-back shows asOf Dec 9.
