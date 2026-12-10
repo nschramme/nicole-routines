@@ -72,3 +72,10 @@
 - New sequence: none. There are 7 active sequences plus Aleks's, and 3 drafts. Replies were checked and still match (0/2/1/0/0/0/0/0).
 - Unusual: Kemi's overdue tasks keep growing and nothing of hers shows as done this week (0 calls, 0 tasks). The 30 automatic LinkedIn connects sitting overdue suggest her LinkedIn automation may be stalled. Analytics returned no rows for Kemi this week. She has sequences, so her figures stay as published (0).
 - Left unchanged: it's Wednesday, so this run doesn't touch sequence lead counts, tasksLast, callTasksLast or the outbound note. tasksByType isn't in this run's list, so it's still stale. The meetings fields weren't touched. node --check passed, and the read-back shows asOf Dec 9.
+
+## 2026-12-10 (Thu)
+- Emails and calls: this week (Dec 7–10) Gavin sent 0 emails and made 23 calls (was 4), with 83 tasks completed. Kemi sent 0 emails and made 53 calls (was 0), with 81 tasks completed. Last week (Nov 30–Dec 6) is unchanged: Gavin 161 emails and 0 calls, Kemi 0 emails and 1 call.
+- Tasks: Gavin has 67 overdue (was 61): 55 calls, 11 automatic LinkedIn connects stamped 00:00 UTC Dec 10 (which is Dec 9 in Central time, so they count as overdue) and 1 LinkedIn message. He has 18 upcoming (was 57), all calls. Kemi cleared her backlog: 0 overdue (was 79) and 24 upcoming call tasks (was 2).
+- New sequence: none. There are still 7 active sequences plus Aleks's, and 3 drafts. Replies were rechecked and still match (0/2/1/0/0/0/0/0).
+- Unusual: Gavin has sent 0 emails so far this week, even though his sequences that include email are active. Kemi's analytics returned rows this time, so her calls moved from 0 to 53.
+- Left unchanged: it's Thursday, so this run doesn't touch sequence lead counts, tasksLast, callTasksLast or the outbound note. tasksByType isn't in this run's list, so it's still stale and its Overdue call-task note no longer matches. The meetings fields weren't touched. node --check passed, and the read-back shows asOf Dec 10 (version 181).
