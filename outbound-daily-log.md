@@ -79,3 +79,9 @@
 - New sequence: none. There are still 7 active sequences plus Aleks's, and 3 drafts. Replies were rechecked and still match (0/2/1/0/0/0/0/0).
 - Unusual: Gavin has sent 0 emails so far this week, even though his sequences that include email are active. Kemi's analytics returned rows this time, so her calls moved from 0 to 53.
 - Left unchanged: it's Thursday, so this run doesn't touch sequence lead counts, tasksLast, callTasksLast or the outbound note. tasksByType isn't in this run's list, so it's still stale and its Overdue call-task note no longer matches. The meetings fields weren't touched. node --check passed, and the read-back shows asOf Dec 10 (version 181).
+## Fri Dec 11, 2026
+- Emails: Gavin 1 this week (Dec 7–11) vs 161 last week (Nov 30–Dec 6); Kemi 0 and 0. Calls: Gavin 23 this week vs 0 last week; Kemi 53 vs 1.
+- Tasks: Gavin 26 overdue (24 calls, 2 LinkedIn messages) and 19 upcoming this week; Kemi 0 overdue and 24 upcoming. Overdue was 67 for Gavin on Dec 10; list_tasks now returns no automatic LinkedIn tasks, so the drop may be a change in what the tool returns, not real progress. I also set the overdue-by-type chart to match.
+- New sequence: none (no new active or paused sequences; drafts still 3). Replies unchanged (Q4 Influencer 1, Aleks 2, rest 0).
+- Outbound note not rewritten (not Monday). Dates, Updated sentence, BDR figures and overdue-by-type updated; page read back with new asOf Dec 11, 2026 and node --check passed.
+- Left unchanged: sequence lead counts (Monday only), all meetings fields, tasks-completed-by-type chart (done values), tasksLast, callTasksLast, NOTES.
