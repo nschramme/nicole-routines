@@ -92,3 +92,10 @@
 - New sequence: none. Active sequences are the same 7 for Gavin and Kemi, and drafts stay at 3. Replies re-checked and unchanged (Gavin's Q4 Influencer 1, Aleks's 2, rest 0).
 - Unusual: the published "completed this week by type" chart (tasksByType done) looks stale (shows last week's 161 emails) and I had no per-type data, so I left it. The 3 overdue LinkedIn messages are not flagged automatic, which conflicts with the page note saying all overdue LinkedIn steps are automatic. Not Monday: no lead counts or outbound note changed.
 - Unchanged: sequence lead counts, all meetings fields, tasksLast, callTasksLast, NOTES, and everything outside the Outbound tab. node --check passed and the live page shows asOf Dec 12, 2026.
+
+## Dec 13, 2026 (Sunday)
+- Emails: Gavin sent 15 this week (Dec 7–13, was 7 on the page) and 161 last week. Kemi 0 both weeks. Calls: Gavin 24 this week, 0 last; Kemi 57 this week, 1 last.
+- Tasks: Gavin has 37 overdue and 0 upcoming; Kemi has 0 overdue and 20 due today. Both are unchanged from the last run.
+- New sequence: none. All 8 active sequences were already on the page and drafts stay at 3. Replies are unchanged (Aleks 2, Gavin's Q4 Influencer 1, others 0).
+- Not Monday, so lead counts, last-week task figures and the outbound note were left alone. Dates moved to Dec 7–13 and the Updated sentence to Sunday, December 13. Page script passed node --check.
+- Unchanged: meetings fields, tasksByType, all sequence lead counts.
