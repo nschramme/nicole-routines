@@ -99,3 +99,10 @@
 - New sequence: none. All 8 active sequences were already on the page and drafts stay at 3. Replies are unchanged (Aleks 2, Gavin's Q4 Influencer 1, others 0).
 - Not Monday, so lead counts, last-week task figures and the outbound note were left alone. Dates moved to Dec 7–13 and the Updated sentence to Sunday, December 13. Page script passed node --check.
 - Unchanged: meetings fields, tasksByType, all sequence lead counts.
+
+## Dec 14, 2026 (Monday)
+- Emails: Gavin sent 29 today and 15 last week (Dec 7–13); Kemi 0 both (her sequences have no email steps; Amplemarket gave no user-level rows). Calls dialed: Gavin 0 today, 24 last week; Kemi 0 today, 57 last week. Completed call tasks last week: Gavin 22, Kemi 55.
+- Tasks: overdue Gavin 22, Kemi 20 (40 are call tasks). Upcoming Dec 14–20: Gavin 90, Kemi 59 (49 due today).
+- New sequence: none. All 8 sequences already on the page. Drafts 3 → 4 (a new UPMC draft by Gavin appeared today). Lead counts refreshed: Aleks's sequence now 0 active / 36 finished; Kemi's Brad 20 active / 1 finished; Kemi's Anna 60 contacted / 59 active / 1 finished. Replies unchanged (3).
+- Outbound note rewritten (Monday). Dates moved to Dec 14 / Dec 7–13 / Dec 14–20 and Updated sentence set to Monday, December 14. Page script passed node --check; read-back confirmed Dec 14.
+- Failed/unusual: analytics could not return tasks completed (query field error), so tasksLast (224, 53) and tasksByType "done" are left as published and are stale. tasksByType "over" for Call and LinkedIn message was updated to match overdue counts. Meetings fields untouched.
