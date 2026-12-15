@@ -106,3 +106,11 @@
 - New sequence: none. All 8 sequences already on the page. Drafts 3 → 4 (a new UPMC draft by Gavin appeared today). Lead counts refreshed: Aleks's sequence now 0 active / 36 finished; Kemi's Brad 20 active / 1 finished; Kemi's Anna 60 contacted / 59 active / 1 finished. Replies unchanged (3).
 - Outbound note rewritten (Monday). Dates moved to Dec 14 / Dec 7–13 / Dec 14–20 and Updated sentence set to Monday, December 14. Page script passed node --check; read-back confirmed Dec 14.
 - Failed/unusual: analytics could not return tasks completed (query field error), so tasksLast (224, 53) and tasksByType "done" are left as published and are stale. tasksByType "over" for Call and LinkedIn message was updated to match overdue counts. Meetings fields untouched.
+- Unchanged: Gavin's Brad sequence (46/46/0/41/5), all replies (0), the four not-started Claims Platform rows, every meetings field, the Updated sentence (already Nov 30), and the dates.
+
+## 2026-12-15 (Tue)
+- Emails/calls this week (Dec 14–15) vs last week (Dec 7–13): Gavin 38 emails, 22 calls vs 15, 24. Kemi 0 emails, 13 calls vs 0, 57.
+- Tasks: overdue Gavin 19, Kemi 36 (17 and 36 are calls, 2 are LinkedIn messages). Upcoming through Dec 20, including today: Gavin 79, Kemi 41.
+- New sequence: none. Aleks has a new active sequence (2027 Target Accounts) that is not on either BDR's lists or tasks, so it was not added. Drafts set to 5 (two new UPMC drafts from Gavin). Replies unchanged at 3.
+- Not Monday: outbound note, lead counts, tasksLast and callTasksLast left as published. Overdue-by-type chart updated to match. Upcoming-task counts came from phone_call tasks only, as the list returned no automatic tasks.
+- Unchanged: meetings fields, all sequence rows, Updated sentence moved to Dec 15. Page read back and script passes node --check.
