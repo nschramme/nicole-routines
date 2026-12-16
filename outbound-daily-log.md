@@ -114,3 +114,8 @@
 - New sequence: none. Aleks has a new active sequence (2027 Target Accounts) that is not on either BDR's lists or tasks, so it was not added. Drafts set to 5 (two new UPMC drafts from Gavin). Replies unchanged at 3.
 - Not Monday: outbound note, lead counts, tasksLast and callTasksLast left as published. Overdue-by-type chart updated to match. Upcoming-task counts came from phone_call tasks only, as the list returned no automatic tasks.
 - Unchanged: meetings fields, all sequence rows, Updated sentence moved to Dec 15. Page read back and script passes node --check.
+## 2026-12-16
+- Gavin: emails 54 this week (Dec 14-16) vs 15 last week; calls 59 vs 24. Kemi: emails 1 vs 0 (no analytics row last week, left at published 0); calls 80 vs 57.
+- Tasks: overdue Gavin 12, Kemi 0; upcoming (today through Dec 20) Gavin 54, Kemi 42. No new sequences; drafts still 5; replies unchanged.
+- Not a Monday: lead counts, tasks-completed figures, and the outbound note left as published. Meetings fields untouched. "Completed this week by task type" chart left as published (not re-pulled).
+- Published; read-back confirmed asOf Dec 16, 2026; node --check passed.
