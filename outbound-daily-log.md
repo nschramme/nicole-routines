@@ -126,3 +126,9 @@
 - New sequence: none. Drafts unchanged at 5. Replies unchanged (Aleks 2, Gavin Q4 Influencer 1, others 0).
 - Outbound note: not rewritten (not Monday). Unusual: nothing failed. The "Completed this week, by type" chart and Monday-only fields (lead counts, callTasksLast, tasksLast) were left as published, so that chart is still as of Dec 16.
 - Unchanged: meetings fields, sequence lead counts, NOTES, every other tab.
+
+## 2026-12-18 (Fri)
+- Emails/calls this week (Dec 14–18): Gavin 84 emails, 75 calls; Kemi 1 email, 94 calls. Last week (Dec 7–13): Gavin 15 and 24; Kemi 0 and 57.
+- Tasks: Gavin has 31 overdue (all call tasks due Dec 16–17) and 18 due Dec 18–20; Kemi has 0 overdue and 28 due today. Gavin's overdue count was 2 on Dec 17, so the jump is worth a look.
+- New sequence: none. Drafts still 5. Replies unchanged (Aleks 2, Gavin Q4 Influencer 1, rest 0). Outbound note not rewritten (not Monday).
+- Unusual: the "Call" row in tasksByType (overdue 2) is outside the fields this run owns, so it was left and now disagrees with Gavin's overdue of 31. Lead counts, meetings fields and tasksLast left as published.
