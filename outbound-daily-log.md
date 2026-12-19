@@ -132,3 +132,9 @@
 - Tasks: Gavin has 31 overdue (all call tasks due Dec 16–17) and 18 due Dec 18–20; Kemi has 0 overdue and 28 due today. Gavin's overdue count was 2 on Dec 17, so the jump is worth a look.
 - New sequence: none. Drafts still 5. Replies unchanged (Aleks 2, Gavin Q4 Influencer 1, rest 0). Outbound note not rewritten (not Monday).
 - Unusual: the "Call" row in tasksByType (overdue 2) is outside the fields this run owns, so it was left and now disagrees with Gavin's overdue of 31. Lead counts, meetings fields and tasksLast left as published.
+## Dec 19, 2026 (Saturday)
+- Emails: Gavin sent 125 this week (Dec 14–19) and 15 last week; Kemi sent 1 and 0. Calls: Gavin 75 and 24, Kemi 122 and 57.
+- Tasks: Gavin has 47 overdue (all call tasks, due Dec 16–18) and 2 upcoming (due Dec 19); Kemi has 0 overdue and 0 upcoming (her next tasks are due Dec 21).
+- New sequence: none for Gavin or Kemi. Replies unchanged. Drafts unchanged at 5.
+- Unusual: tasksByType "done" figures and the Monday-only fields (callTasksLast, tasksLast, lead counts) were left as published; Monday note not touched. Aleks has a new active sequence ("2027 Target Accounts") not on the page, left alone as out of scope.
+- Unchanged: every meetings field, the NOTES constant, and all other tabs. node --check passed; page read back shows Dec 19, 2026.
