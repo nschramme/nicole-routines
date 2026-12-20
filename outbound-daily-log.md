@@ -138,3 +138,10 @@
 - New sequence: none for Gavin or Kemi. Replies unchanged. Drafts unchanged at 5.
 - Unusual: tasksByType "done" figures and the Monday-only fields (callTasksLast, tasksLast, lead counts) were left as published; Monday note not touched. Aleks has a new active sequence ("2027 Target Accounts") not on the page, left alone as out of scope.
 - Unchanged: every meetings field, the NOTES constant, and all other tabs. node --check passed; page read back shows Dec 19, 2026.
+
+## Dec 20, 2026 (Sunday)
+- Emails and calls: Gavin sent 130 emails this week (Dec 14–20) and 15 last week, dialed 75 calls this week and 24 last week. Kemi sent 1 email this week and 0 last week, dialed 122 calls this week and 57 last week.
+- Tasks: Gavin has 48 overdue (all call tasks due Dec 16–19) and 0 upcoming before the end of the week; Kemi has 0 overdue and 0 upcoming (her next calls are due Dec 21). Call overdue count in the by-type chart changed from 47 to 48 to match.
+- New sequence: none. Drafts stay at 5. Replies unchanged (Aleks 2, Gavin Q4 Influencer 1, all others 0).
+- Outbound note not rewritten (not Monday). Lead counts, tasksLast, callTasksLast, and all meetings fields left as published. Analytics shows Gavin 109 and Kemi 85 tasks completed last week against 224 and 53 on the page; left unchanged until Monday.
+- Page updated to version 221 with asOf Dec 20; node --check passed.
