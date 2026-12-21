@@ -145,3 +145,10 @@
 - New sequence: none. Drafts stay at 5. Replies unchanged (Aleks 2, Gavin Q4 Influencer 1, all others 0).
 - Outbound note not rewritten (not Monday). Lead counts, tasksLast, callTasksLast, and all meetings fields left as published. Analytics shows Gavin 109 and Kemi 85 tasks completed last week against 224 and 53 on the page; left unchanged until Monday.
 - Page updated to version 221 with asOf Dec 20; node --check passed.
+
+## Mon Dec 21, 2026
+- Emails: Gavin sent 6 this week (Dec 21) and 130 last week (Dec 14–20); Kemi sent 0 and 1. Calls dialed: Gavin 0 and 75, Kemi 0 and 122. Call tasks completed last week: Gavin 72, Kemi 117 (all tasks: 201 and 118).
+- Tasks: overdue 47 (Gavin 47, Kemi 0, all call tasks); upcoming through Dec 27 is 115 (Gavin 67, Kemi 48), 30 of them due today.
+- New sequence: none. Drafts stay at 5. Lead counts refreshed for all 8 rows (Monday): 330 leads, 13 bounced/blocked/errored, 3 email replies (Aleks 2, Gavin Q4 influencer 1), only counts of leads changed on the Q4 influencer, Claims Platform Anna, and both Kemi sequences.
+- Outbound note rewritten (Mondays) with figures from this run; meetings quoted only as on the page (0, as of Dec 8). Gavin's dialing stopped after Dec 16 and the data does not say why; the note labels the reason a hypothesis.
+- Unusual: analytics gave no timezone metadata for its date buckets. Nothing failed. Unchanged: meetings fields, every other section of the page, all other NOTES entries.
