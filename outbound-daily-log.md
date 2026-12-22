@@ -152,3 +152,10 @@
 - New sequence: none. Drafts stay at 5. Lead counts refreshed for all 8 rows (Monday): 330 leads, 13 bounced/blocked/errored, 3 email replies (Aleks 2, Gavin Q4 influencer 1), only counts of leads changed on the Q4 influencer, Claims Platform Anna, and both Kemi sequences.
 - Outbound note rewritten (Mondays) with figures from this run; meetings quoted only as on the page (0, as of Dec 8). Gavin's dialing stopped after Dec 16 and the data does not say why; the note labels the reason a hypothesis.
 - Unusual: analytics gave no timezone metadata for its date buckets. Nothing failed. Unchanged: meetings fields, every other section of the page, all other NOTES entries.
+
+## Dec 22, 2026
+- Emails/calls: Gavin 18 emails and 13 calls this week (Dec 21–22) vs 130 and 75 last week. Kemi 0 and 0 this week vs 1 and 122 last week.
+- Tasks: Gavin 20 overdue (all call tasks) and 66 upcoming through Dec 27. Kemi 0 overdue and 0 upcoming; her next task is due Jan 4.
+- New sequence: none. Replies unchanged (Aleks 2, Gavin Influencer v1 1, others 0). Drafts still 5. Not a Monday, so lead counts, callTasksLast, tasksLast and the outbound note were left alone.
+- Unusual: Kemi's upcoming fell from 48 (Dec 21) to 0 with no tasks completed or overdue, so those tasks were probably paused, skipped or removed in Amplemarket; worth a look. The "Completed this week, by task type" chart still shows zeros (not a daily figure) although Gavin finished 31 tasks on Dec 21.
+- Unchanged: meetings fields, sequence lead counts, NOTES. Updated sentence and dates moved to Dec 22 (page version 1797943927-6031).
