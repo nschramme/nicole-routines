@@ -159,3 +159,10 @@
 - New sequence: none. Replies unchanged (Aleks 2, Gavin Influencer v1 1, others 0). Drafts still 5. Not a Monday, so lead counts, callTasksLast, tasksLast and the outbound note were left alone.
 - Unusual: Kemi's upcoming fell from 48 (Dec 21) to 0 with no tasks completed or overdue, so those tasks were probably paused, skipped or removed in Amplemarket; worth a look. The "Completed this week, by task type" chart still shows zeros (not a daily figure) although Gavin finished 31 tasks on Dec 21.
 - Unchanged: meetings fields, sequence lead counts, NOTES. Updated sentence and dates moved to Dec 22 (page version 1797943927-6031).
+
+## 2026-12-23 (Wed)
+- Emails/calls: Gavin 28 emails and 13 calls this week (Dec 21–23), 130 and 75 last week. Kemi 0 and 0 this week (analytics returned no rows, so left as published; she has active sequences), 1 and 122 last week.
+- Tasks: Gavin has 25 overdue (all call tasks), 5 upcoming through Dec 27; Kemi 0 and 0. Completed-by-type chart left as published (analytics gave only totals: Gavin 41 tasks this week).
+- New sequence: none. Drafts still 5. Replies unchanged (Aleks 2, Gavin Q4 Influencer 1, others 0). Lead counts left alone (not Monday); no Monday note.
+- Unusual: Gavin's upcoming dropped from 66 to 5; the upcoming list has nothing due Dec 24–26.
+- Unchanged: meetings fields, sequence rows and counts, NOTES. Updated sentence and dates set to Dec 23. Read-back confirmed asOf Dec 23; node --check passed.
