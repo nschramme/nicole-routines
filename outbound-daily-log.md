@@ -173,3 +173,8 @@
 - New sequence: none. Drafts still 5. Replies unchanged (Aleks 2, Gavin Q4 Influencer 1, others 0). Lead counts left alone (not Monday); no Monday note.
 - Unusual: overdue went from 25 to 62 because Dec 23 calls rolled over unfinished.
 - Unchanged: meetings fields, sequence rows and counts, NOTES, Monday-only fields. Updated sentence and dates set to Dec 24. Read-back confirmed asOf Dec 24; node --check not run (no local copy of the page script).
+## 2026-12-25 (Friday)
+- Emails/calls this week (Dec 21–25) vs last week (Dec 14–20): Gavin 36/13 vs 130/75; Kemi 0/0 vs 1/122.
+- Tasks: Gavin 62 overdue (all call tasks), 5 upcoming through Sunday; Kemi 0 overdue, 0 upcoming. No new sequences (8 rows unchanged; drafts still 5). Replies unchanged (Aleks 2, Gavin Q4 Influencer 1).
+- Not Monday: lead counts, last-week task counts and the outbound note were left as published. Nothing failed.
+- Changed only thisWeek, restOfWeek, asOf and the Updated sentence (now Friday, December 25, 2026). Meetings fields untouched.
