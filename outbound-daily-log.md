@@ -185,3 +185,10 @@
 - No new sequence. Monday-only items (lead counts, last-week call tasks, outbound note) skipped. Meetings fields untouched.
 - Unusual: none. All figures matched what was published, so only thisWeek, restOfWeek, asOf and the Updated sentence changed (now Dec 26).
 - Unchanged: all sequence rows, tasksByType, drafts, NOTES, and every other tab.
+
+## 2026-12-27 (Sun)
+- Emails/calls this week (Dec 21–27) vs last week: Gavin 36/13 vs 130/75; Kemi 0/0 vs 1/122. Kemi's analytics returned no rows for this week but she has active sequences, so her figures stay as published (already 0).
+- Tasks: 62 overdue (Gavin; Kemi 0), 4 upcoming for the rest of the week (Gavin 4, was 5; Kemi 0). Overdue is all Gavin's call tasks.
+- New sequence: none. Drafts still 5. Replies unchanged (Aleks 2, Gavin Influencer 1, others 0).
+- Not Monday: lead counts and the outbound note were not touched. Dates moved to Dec 27 (thisWeek Dec 21–27, restOfWeek Dec 27, Updated sentence). Read back confirmed asOf Dec 27; node --check passed.
+- Unchanged: meetings fields, sequence lead counts, tasksByType, every other tab.
