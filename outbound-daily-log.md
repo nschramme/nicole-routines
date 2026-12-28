@@ -192,3 +192,10 @@
 - New sequence: none. Drafts still 5. Replies unchanged (Aleks 2, Gavin Influencer 1, others 0).
 - Not Monday: lead counts and the outbound note were not touched. Dates moved to Dec 27 (thisWeek Dec 21–27, restOfWeek Dec 27, Updated sentence). Read back confirmed asOf Dec 27; node --check passed.
 - Unchanged: meetings fields, sequence lead counts, tasksByType, every other tab.
+
+## 2026-12-28 (Monday)
+- Emails/calls: Gavin sent 15 emails and dialed 0 calls this week (Dec 28, Monday morning); last week (Dec 21–27) 36 emails, 13 calls, 50 tasks finished, 13 call tasks. Kemi: analytics returned no rows (retried once); her call tasks last week are 0 from the completed list, and she has no task due before Jan 4. Her figures were rolled forward as 0 (this week's published 0s moved to last week), not confirmed by analytics.
+- Tasks: Gavin 66 overdue (all call tasks, due Dec 22–27), 34 upcoming through Jan 3 (17 due today incl. 1 automatic LinkedIn message, 17 later). Kemi 0 and 0.
+- Sequences: no new sequence (5 drafts, 7 active plus Aleks's). Lead counts refreshed: Kemi Brad sequence 21→20 leads (active 16→15); Gavin Claims Anna replies 0→1 (out-of-office auto-reply). Others unchanged.
+- Outbound note rewritten (Monday). Read back confirmed asOf Dec 28; node --check passed.
+- Unchanged: meetings fields, meetingsAsOf (Dec 21), drafts, every other tab and note.
