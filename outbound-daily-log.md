@@ -199,3 +199,8 @@
 - Sequences: no new sequence (5 drafts, 7 active plus Aleks's). Lead counts refreshed: Kemi Brad sequence 21→20 leads (active 16→15); Gavin Claims Anna replies 0→1 (out-of-office auto-reply). Others unchanged.
 - Outbound note rewritten (Monday). Read back confirmed asOf Dec 28; node --check passed.
 - Unchanged: meetings fields, meetingsAsOf (Dec 21), drafts, every other tab and note.
+## 2026-12-29 (Tue)
+- Emails: Gavin sent 39 this week (Dec 28–29) and 36 last week (Dec 21–27); calls 0 this week (no call row returned) and 13 last week. Kemi: analytics returned no rows, so her figures are left at the published 0s.
+- Tasks: Gavin has 62 overdue (all call tasks) and 17 upcoming through Jan 3; Kemi has 0 and 0. Drafts went from 5 to 6 (Kemi created a draft sequence on Dec 28).
+- New sequence: none. Replies unchanged (Aleks 2, Q4 Influencer 1, Anna 1, all others 0). Outbound note not rewritten (not Monday).
+- Unchanged: sequence lead counts (Monday only), completed-by-type chart, tasksLast/callTasksLast, all meetings fields, other tabs.
