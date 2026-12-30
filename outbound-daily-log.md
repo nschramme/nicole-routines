@@ -204,3 +204,9 @@
 - Tasks: Gavin has 62 overdue (all call tasks) and 17 upcoming through Jan 3; Kemi has 0 and 0. Drafts went from 5 to 6 (Kemi created a draft sequence on Dec 28).
 - New sequence: none. Replies unchanged (Aleks 2, Q4 Influencer 1, Anna 1, all others 0). Outbound note not rewritten (not Monday).
 - Unchanged: sequence lead counts (Monday only), completed-by-type chart, tasksLast/callTasksLast, all meetings fields, other tabs.
+## 2026-12-30
+- Emails/calls: Gavin sent 55 and dialed 8 this week (Dec 28-30), 36 and 13 last week (Dec 21-27). Kemi's analytics returned no rows; she has active sequences, so her figures stay as published (0).
+- Tasks: Gavin 0 overdue, 13 upcoming (to Jan 3); Kemi 0 and 0. The 62 overdue calls from yesterday are gone (all due tasks are today's). Call-task overdue chart reset to 0.
+- New sequence: none. Drafts still 6. Replies unchanged (Aleks 2, Influencer 1, Anna 1, others 0). Tasks-completed figures were unavailable from analytics (not needed, not a Monday).
+- Outbound note not rewritten (not Monday). Updated sentence changed to Wednesday, December 30, 2026. Page read back: asOf Dec 30, 2026 confirmed, script passes node --check.
+- Unchanged: lead counts, meetings fields, NOTES.
