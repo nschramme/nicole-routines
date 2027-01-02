@@ -217,3 +217,10 @@
 - New sequence: none. Drafts changed from 6 to 7 (counting drafts named for Gavin or Kemi; Kemi's "Inbound Re-Engagment" draft was created Dec 30). Replies re-counted, all unchanged.
 - Note: Monday-only items (lead counts, callTasksLast, tasksLast, outbound note) were not touched. Updated sentence and dates set to Jan 1, 2027; page read back and script passes node --check.
 - Unchanged: all sequence rows, meetings fields, meetingsAsOf, every other tab and NOTES entry.
+
+## Jan 2, 2027 (Saturday)
+- Emails and calls: Gavin sent 55 emails and dialed 8 calls this week (Dec 28–Jan 2), against 36 and 13 last week (Dec 21–27). Kemi is 0 for both weeks (analytics returned no rows for her; her task counts came only from account-wide subtraction, so they were ignored and her published figures stay).
+- Tasks: Gavin has 57 overdue (all phone calls due Dec 30) and 13 upcoming (due Jan 3); Kemi has 0 and 0.
+- New sequence: none. All 7 active sequences are already on the page and drafts stay at 7. Replies re-counted and unchanged (Aleks 2, Gavin Q4 Influencer 1, Gavin Anna 1, others 0).
+- Outbound note: not rewritten (not Monday). Nothing failed. Node syntax check passed and the readback shows asOf Jan 2, 2027.
+- Changed: thisWeek, restOfWeek, asOf, and the Updated sentence only. Unchanged: all lead counts (Monday only), meetings fields, and every other tab.
